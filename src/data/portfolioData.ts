@@ -291,6 +291,37 @@ export const PORTFOLIO_DATA = {
   ],
   projects: [
     {
+      id: "proj-civiya",
+      slug: "civiya-ats-cv-checker",
+      year: "2026",
+      category: "web",
+      title: {
+        fr: "CIVIYA — Vérificateur ATS & Constructeur de CV",
+        en: "CIVIYA — Privacy-First Trilingual ATS CV Checker",
+      },
+      client: "CIVIYA (PARSO)",
+      summary: {
+        fr: "Application web 100% client-side (EN/FR/AR) pour tester la compatibilité d'un CV (PDF ou image) avec les systèmes ATS via PDF.js et Tesseract.js, avec diagnostic détaillé et générateur de CV A4 prêt à imprimer.",
+        en: "100% client-side trilingual web app (EN/FR/AR) that tests CV compatibility (PDF & images) against ATS systems using PDF.js and Tesseract.js, featuring deterministic scoring and an editable print-ready A4 CV builder.",
+      },
+      challenge: {
+        fr: "Permettre aux candidats d'analyser leurs CV en français, anglais ou arabe (RTL) sans jamais envoyer de données personnelles vers un serveur externe.",
+        en: "Enable candidates to analyze CVs in English, French, or Arabic (RTL) without ever uploading personal documents to an external server.",
+      },
+      solution: {
+        fr: "Pipeline local combinant PDF.js (extraction par coordonnées X/Y et détection multi-colonnes) et Tesseract.js (OCR pour images et scans), couplé à un moteur heuristique déterministe.",
+        en: "Local pipeline combining PDF.js (X/Y coordinate parsing and multi-column detection) with Tesseract.js (OCR for images and scans), paired with a deterministic heuristic scoring engine.",
+      },
+      impact: {
+        fr: "En ligne sur civiya.vercel.app avec zéro stockage serveur, support RTL/LTR fluide, matching de mots-clés d'offres d'emploi et export PDF A4 instantané.",
+        en: "Live on civiya.vercel.app with zero server storage, smooth RTL/LTR switching, job description keyword matching, and instant A4 PDF export.",
+      },
+      stack: ["HTML5", "Tailwind CSS", "Vanilla JS", "PDF.js", "Tesseract.js", "OCR"],
+      repoUrl: "https://github.com/DarkMed04/PARSO",
+      liveUrl: "https://civiya.vercel.app/",
+      featured: true,
+    },
+    {
       id: "proj-konkours",
       slug: "konkours-exam-prep-platform",
       year: "2026",
